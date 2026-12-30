@@ -10,7 +10,7 @@ I make free, open source apps, mostly because so many free tools are buggy or co
 
 **If you're happy to build from the code**
 
-- **[Sora](https://venugopinath.me/sora)** is a voice assistant for the Mac menu bar. Hold a key to dictate, or ask about what's on your screen. ([code](https://github.com/TheProductArchitect/Sora))
+- **[Wilma](https://venugopinath.me/wilma)** is a private voice assistant for the Mac menu bar. Hold a key to dictate, or ask about what's on your screen. ([code](https://github.com/TheProductArchitect/Wilma))
 - **[LocalMind](https://venugopinath.me/localmind)** runs AI agents on your Mac and shows you what they're doing. ([code](https://github.com/TheProductArchitect/localmind))
 - **[Cecilia's Notes](https://venugopinath.me/cecilias-notes)** is a handwriting-first notes app for iPad, iPhone and Mac. ([code](https://github.com/TheProductArchitect/cecilias-notes))
 
